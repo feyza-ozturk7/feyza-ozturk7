@@ -21,7 +21,7 @@ Gesture-controlled fragrance and ambient RGB lighting console built around the `
 [![Simulate on Wokwi](https://img.shields.io/badge/Live_Demo-Wokwi-00979D?style=flat-square&logo=arduino&logoColor=white)](https://wokwi.com/projects/482222544240750593)
 [![Build firmware](https://img.shields.io/github/actions/workflow/status/feyza-ozturk7/smart-traffic-light-system/build.yml?branch=main&style=flat-square&label=Build)](https://github.com/feyza-ozturk7/smart-traffic-light-system/actions/workflows/build.yml)
 
-My first embedded C++ learning project — cycling red, yellow, and green LEDs through a standard traffic sequence with documented Ohm's-law current-limiting resistor calculations.
+Arduino traffic light controller with an on-demand pedestrian crossing button — featuring walk/don't-walk LEDs, `millis()`-based button polling, minimum car-green enforcement, blinking walk warning, all-red safety clearance, and documented Ohm's-law resistor sizing.
 
 ---
 
